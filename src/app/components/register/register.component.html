@@ -1,0 +1,24 @@
+<div class="container">
+  <h2>Registro</h2>
+  <form [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+    <div>
+      <label>Nombre:</label>
+      <input formControlName="nombre" type="text">
+      <p *ngIf="registerForm.get('nombre')?.invalid && registerForm.get('nombre')?.touched">Mínimo 3 caracteres</p>
+    </div>
+    <div>
+      <label>Email:</label>
+      <input formControlName="email" type="email">
+      <p *ngIf="registerForm.get('email')?.invalid && registerForm.get('email')?.touched">Email inválido</p>
+    </div>
+    <div>
+      <label>Contraseña:</label>
+      <input formControlName="password" type="password">
+      <p *ngIf="registerForm.get('password')?.invalid && registerForm.get('password')?.touched">Mínimo 6 caracteres</p>
+    </div>
+    <button type="submit" [disabled]="registerForm.invalid">Registrarse</button>
+    <p style="color:green" *ngIf="successMsg">{{ successMsg }}</p>
+    <p style="color:red" *ngIf="errorMsg">{{ errorMsg }}</p>
+    <p>¿Ya tienes cuenta? <a routerLink="/login">Inicia sesión</a></p>
+  </form>
+</div>

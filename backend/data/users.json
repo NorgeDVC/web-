@@ -1,0 +1,43 @@
+[
+  {},
+  {
+    "id": "1782931302100",
+    "nombre": "Norge",
+    "email": "norgedvc1@gmail.com",
+    "password": "$2b$10$QaTQKsGkmymeWbfW7H4CW.852HVMf674v/u3zVZYqEcR8j3B0mmr.",
+    "isActive": false,
+    "createdAt": "2026-07-01T18:41:42.100Z"
+  },
+  {
+    "id": "1782932714826",
+    "nombre": "Test User",
+    "email": "testuser@test.com",
+    "password": "$2b$10$JKgiWrademIz8NAtv.n3M.KaEsh8aYE0zCWIvH5TMSNxHXD2Rxnce",
+    "isActive": true,
+    "createdAt": "2026-07-01T19:05:14.826Z"
+  },
+  {
+    "id": "1782933277047",
+    "nombre": "Another User",
+    "email": "another@test.com",
+    "password": "$2b$10$kQX41UEOCCTv8HKEI162veEGF5VA/TP3Cwki6q6i1s7v73D1T6V4u",
+    "isActive": true,
+    "createdAt": "2026-07-01T19:14:37.047Z"
+  },
+  {
+    "id": "1782942487552",
+    "nombre": "Norge",
+    "email": "Norgedvc@gmail.com",
+    "password": "$2b$10$hMPYRsXuJplPkYOLwhbpKu7DGiGVP6UEJDfLrbSzTkJ8LGrCeW59e",
+    "isActive": true,
+    "createdAt": "2026-07-01T21:48:07.552Z"
+  },
+  {
+    "id": "1782944133095",
+    "nombre": "Jorge",
+    "email": "jorgedevalescreagh21@gmail.com",
+    "password": "$2b$10$77CxYTuHOMT7X2q93nrQ.eDeCdo92YuQfLM15FSR35kXm28XtTTVa",
+    "isActive": true,
+    "createdAt": "2026-07-01T22:15:33.095Z"
+  }
+]
